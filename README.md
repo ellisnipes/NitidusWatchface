@@ -2,7 +2,7 @@
 
 ### A liquid-glass watch face for Wear OS
 
-![Nitidus watch face preview](images/nitidus-preview.png)
+![Nitidus watch face preview](nitidus-preview.png)
 
 Nitidus displays a large vertical clock in glass-style digits over a soft, glowing background. Four small activity cards keep useful details close at hand.
 
